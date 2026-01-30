@@ -21,8 +21,6 @@ public class MyController {
     @Autowired
     private ProductRepo productRepo;
 
-    //http://localhost:8080/swagger-ui/index.html
-
     @GetMapping
     public Object getAll(){
         var products = productRepo.findAll();
